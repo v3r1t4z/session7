@@ -1,0 +1,307 @@
+Using CPython 3.14.4 interpreter at: /opt/homebrew/opt/python@3.14/bin/python3.14
+Creating virtual environment at: .venv
+Downloading uvloop (1.3MiB)
+ Downloaded uvloop
+Installed 33 packages in 46ms
+INFO:     Started server process [47592]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8107 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49518 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49520 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49522 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49527 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49528 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49529 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49530 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49532 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49533 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49534 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49535 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49536 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49537 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49538 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49539 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49541 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49544 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49545 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49546 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49547 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49548 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49550 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49551 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49552 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49553 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49555 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49556 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49557 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49558 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49559 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49560 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49561 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49562 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49563 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49564 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49566 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49567 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49568 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49569 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49570 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49571 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49572 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49573 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49574 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49575 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49576 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49578 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49579 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49580 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49581 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49582 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49583 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49584 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49585 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49587 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49588 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49589 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49590 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49591 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49592 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49593 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49594 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49595 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49596 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49597 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49598 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49599 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49600 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49601 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49602 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49603 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49604 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49605 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49606 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49607 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49608 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49609 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49610 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49612 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49613 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49614 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49615 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49616 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49617 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49618 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49619 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49620 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49621 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49623 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49624 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49625 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49626 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49627 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49628 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49629 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49630 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49631 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49633 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49636 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49637 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49638 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49639 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49640 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49643 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49644 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49645 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49646 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49647 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49648 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49649 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49650 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49651 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49652 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49653 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49654 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49655 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49656 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49657 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49658 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49659 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49660 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49661 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49662 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49663 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49664 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49665 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49667 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49668 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49669 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49670 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49672 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49674 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49675 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49676 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49677 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49679 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49680 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49681 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49682 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49683 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49684 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49685 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49686 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49687 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49688 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49690 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49691 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49693 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49694 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49696 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49697 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49698 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49699 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49700 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49703 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49704 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49705 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49706 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49707 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49710 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49711 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49712 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49713 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49715 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49716 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49717 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49718 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49719 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49720 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49721 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49722 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49723 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49724 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49725 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49726 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49727 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49728 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49729 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49730 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49731 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49732 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49733 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49734 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49735 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49736 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49737 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49738 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49739 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49740 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49741 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49742 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49743 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49744 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49745 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49746 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49747 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49748 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49749 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49750 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49751 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49752 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49753 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49754 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49755 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49756 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49757 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49758 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49759 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49760 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49761 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49762 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49763 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49764 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49765 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49766 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49767 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49768 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49769 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49770 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49771 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49772 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49773 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49774 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49775 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49776 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49777 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49778 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49779 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49780 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49781 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49782 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49783 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49784 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49785 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49786 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49787 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49788 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49790 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49791 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49792 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49793 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49794 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49795 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49796 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49797 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49798 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49799 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49800 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49801 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49802 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49803 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49805 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49806 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49807 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49808 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49809 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49810 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49811 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49812 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49813 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49814 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49815 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49816 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49817 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49818 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49819 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49820 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49821 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49822 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49823 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49825 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49826 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49827 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49830 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49831 - "POST /v1/embed HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49832 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49833 - "POST /v1/chat HTTP/1.1" 400 Bad Request
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47592]
