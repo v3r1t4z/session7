@@ -10,7 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from jsonschema import Draft202012Validator, ValidationError
 
 ROOT = Path(__file__).parent
-load_dotenv(ROOT.parent / ".env")
+load_dotenv(ROOT.parent / ".env", override=True)
 
 import db
 import providers as P
@@ -21,6 +21,7 @@ import embedders as E
 
 DEFAULT_ORDER = ["ollama", "gemini", "nvidia", "groq", "cerebras", "openrouter", "github"]
 ORDER = [x.strip() for x in os.getenv("LLM_ORDER", ",".join(DEFAULT_ORDER)).split(",") if x.strip()]
+DEFAULT_ROUTER_ORDER = ["cerebras", "groq", "nvidia", "github", "gemini", "ollama"]
 ROUTER_ORDER = [x.strip() for x in os.getenv("ROUTER_ORDER", ",".join(DEFAULT_ROUTER_ORDER)).split(",") if x.strip()]
 PORT = int(os.getenv("GATEWAY_V7_PORT", "8107"))
 

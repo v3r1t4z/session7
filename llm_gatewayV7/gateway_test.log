@@ -1,0 +1,33 @@
+INFO:     Started server process [49888]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8107 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62439 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62441 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62446 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62447 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62450 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62451 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62454 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62455 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62462 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62463 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62485 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62486 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62489 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62490 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62493 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62494 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62498 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62499 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62510 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62511 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62514 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62515 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62519 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62520 - "POST /v1/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62527 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62528 - "POST /v1/embed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /v1/routers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62532 - "POST /v1/chat HTTP/1.1" 200 OK

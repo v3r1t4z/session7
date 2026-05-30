@@ -1,61 +1,70 @@
-[05/29/26 18:51:23] INFO     Processing request of type            server.py:727
+[05/30/26 13:54:23] INFO     Processing request of type            server.py:727
                              ListToolsRequest                                   
-[05/29/26 18:51:30] INFO     Processing request of type            server.py:727
+[05/30/26 13:54:34] INFO     Processing request of type            server.py:727
                              CallToolRequest                                    
-[05/29/26 18:51:43] INFO     Processing request of type            server.py:727
+[05/30/26 13:54:46] INFO     Processing request of type            server.py:727
                              CallToolRequest                                    
 [INIT].... → Crawl4AI 0.8.6 
 [FETCH]... ↓ https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
-| ✓ | ⏱: 4.24s 
+| ✓ | ⏱: 6.72s 
 [SCRAPE].. ◆ https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
 | ✓ | ⏱: 0.01s 
 [COMPLETE] ● https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
-| ✓ | ⏱: 4.26s 
-[05/29/26 18:52:05] INFO     Processing request of type            server.py:727
+| ✓ | ⏱: 6.74s 
+[05/30/26 13:55:12] INFO     Processing request of type            server.py:727
                              CallToolRequest                                    
+[INIT].... → Crawl4AI 0.8.6 
+[FETCH]... ↓ https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
+| ✓ | ⏱: 4.30s 
+[SCRAPE].. ◆ https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
+| ✓ | ⏱: 0.01s 
+[COMPLETE] ● https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls
+| ✓ | ⏱: 4.33s 
 
 ══════════════════════════════════════════════════════════════════════════════
-run ebb641cb  ─  query: Search for "Python asyncio best practices", read the top 3 results, and give me a short numbered list of the advice they agree on.
+run e59b6211  ─  query: Search for "Python asyncio best practices", read the top 3 results, and give me a short numbered list of the advice they agree on.
 ══════════════════════════════════════════════════════════════════════════════
-[mcp] loaded 11 tools: ['web_search', 'fetch_url', 'get_time', 'currency_convert', 'read_file', 'list_dir', 'create_file', 'update_file', 'edit_file', 'index_document', 'search_knowledge']
 
-─── iter 1 ─────────────────────────────────────────────
+[START] run e59b6211  ─  query: Search for "Python asyncio best practices", read the top 3 results, and give me a short numbered list of the advice they agree on.
+
+
+--- Iteration 1 ---
 [memory.read]   8 hits
-[perception]    ○ g:5ce9b0f8 — Search for "Python asyncio best practices"
-[perception]    ○ g:4a61531b — Fetch the first search result
-[perception]    ○ g:3a495623 — Fetch the second search result
-[perception]    ○ g:49b8e8d0 — Fetch the third search result
-[perception]    ○ g:38deb997 — Identify the advice they agree on and present it as a short numbered list
+[perception]    ○ g:c4eaeea8 — Search for "Python asyncio best practices"
+[perception]    ○ g:c1c43425 — Fetch the first search result
+[perception]    ○ g:ff262b3e — Fetch the second search result
+[perception]    ○ g:2868e652 — Fetch the third search result
+[perception]    ○ g:1e05a075 — Summarise the common advice from the results into a short numbered list
 [decision]      TOOL_CALL: web_search({"query": "Python asyncio best practices"})
-[action]        → [artifact art:87183a374327c68c, 10405 bytes] preview: {   "title": "Asyncio Best Practices and Common Pitfalls - Shane's Personal Blog",   "url": "https://www.shanechang.com/p/python-asyncio-best-prac...   +art:87183a374327c68c
+[action]        → [artifact art:fbd043fa196a6da0, 10764 bytes] preview: {   "title": "Asyncio Best Practices and Common Pitfalls - Shane's Personal Blog",   "url": "https://www.shanechang.com/p/python-asyncio-best-prac...   +art:fbd043fa196a6da0
 
-─── iter 2 ─────────────────────────────────────────────
+--- Iteration 2 ---
 [memory.read]   8 hits
-[perception]    ✓ g:5ce9b0f8 — Search for "Python asyncio best practices"
-[perception]    ○ g:4a61531b — Fetch the first search result
-[perception]    ○ g:3a495623 — Fetch the second search result
-[perception]    ○ g:49b8e8d0 — Fetch the third search result
-[perception]    ○ g:38deb997 — Identify the advice they agree on and present it as a short numbered list
-[decision]      TOOL_CALL: fetch_url({"timeout": 10, "url": "https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls"})
+[perception]    ✓ g:c4eaeea8 — Search for "Python asyncio best practices"
+[perception]    ○ g:c1c43425 — Fetch the first search result
+[perception]    ○ g:ff262b3e — Fetch the second search result
+[perception]    ○ g:2868e652 — Fetch the third search result
+[perception]    ○ g:1e05a075 — Summarise the common advice from the results into a short numbered list
+[decision]      TOOL_CALL: fetch_url({"url": "https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls"})
 [action]        → [artifact art:4b12344d2c8b0e5c, 8594 bytes] preview: {   "status": 301,   "content_type": "text/markdown",   "length_bytes": 8336,   "text": "[![Avatar](https://shanechang.com/favicon.svg)](https://sh...   +art:4b12344d2c8b0e5c
 
-─── iter 3 ─────────────────────────────────────────────
+--- Iteration 3 ---
 [memory.read]   8 hits
-[perception]    ✓ g:5ce9b0f8 — Search for "Python asyncio best practices"
-[perception]    ✓ g:4a61531b — Fetch the first search result
-[perception]    ○ g:3a495623 — Fetch the second search result
-[perception]    ○ g:49b8e8d0 — Fetch the third search result
-[perception]    ○ g:38deb997 — Identify the advice they agree on and present it as a short numbered list
-[decision]      TOOL_CALL: web_search({"query": "Python asyncio best practices"})
-[action]        → [artifact art:87183a374327c68c, 10405 bytes] preview: {   "title": "Asyncio Best Practices and Common Pitfalls - Shane's Personal Blog",   "url": "https://www.shanechang.com/p/python-asyncio-best-prac...   +art:87183a374327c68c
+[perception]    ✓ g:c4eaeea8 — Search for "Python asyncio best practices"
+[perception]    ✓ g:c1c43425 — Fetch the first search result
+[perception]    ○ g:ff262b3e — Fetch the second search result
+[perception]    ○ g:2868e652 — Fetch the third search result
+[perception]    ○ g:1e05a075 — Summarise the common advice from the results into a short numbered list
+[decision]      TOOL_CALL: fetch_url({"url": "https://www.shanechang.com/p/python-asyncio-best-practices-pitfalls"})
+[action]        → [artifact art:4b12344d2c8b0e5c, 8594 bytes] preview: {   "status": 301,   "content_type": "text/markdown",   "length_bytes": 8336,   "text": "[![Avatar](https://shanechang.com/favicon.svg)](https://sh...   +art:4b12344d2c8b0e5c
 
-─── iter 4 ─────────────────────────────────────────────
+--- Iteration 4 ---
 [memory.read]   8 hits
   + Exception Group Traceback (most recent call last):
-  |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 170, in <module>
+  |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 171, in <module>
   |     main()
   |     ~~~~^^
-  |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 166, in main
+  |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 167, in main
   |     asyncio.run(run(query))
   |     ~~~~~~~~~~~^^^^^^^^^^^^
   |   File "/opt/homebrew/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
@@ -97,7 +106,7 @@ run ebb641cb  ─  query: Search for "Python asyncio best practices", read the t
     | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
     +-+---------------- 1 ----------------
       | Traceback (most recent call last):
-      |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 95, in run
+      |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/agent7.py", line 96, in run
       |     obs = perception.observe(query, hits, history, prior_goals, run_id)
       |   File "/Users/abhinavbhatt/Documents/ai/session7/S7code/perception.py", line 171, in observe
       |     reply = LLM().chat(

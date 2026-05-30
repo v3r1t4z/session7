@@ -69,7 +69,7 @@ for title, fail_log, success_log in custom_queries:
     readme_content += read_log(success_log)
     readme_content += "\n```\n\n"
 
-with open("README.md", "w") as f:
+with open("../README.md", "w") as f:
     f.write(readme_content)
 
 print("README.md successfully generated.")

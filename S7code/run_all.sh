@@ -1,5 +1,17 @@
 #!/bin/bash
 
+# Start gateway
+echo "Killing any existing gateway on port 8107..."
+lsof -ti:8107 | xargs kill -9 2>/dev/null || true
+echo "Starting Gateway..."
+pushd ../llm_gatewayV7 > /dev/null
+./run.sh > ../gateway_runall.log 2>&1 &
+popd > /dev/null
+echo "Waiting for gateway to boot..."
+sleep 3
+echo "Cleaning state..."
+rm -rf state/*
+
 # Base queries
 uv run python agent7.py "Fetch https://en.wikipedia.org/wiki/Claude_Shannon and tell me his birth date, death date, and three key contributions to information theory." > ../query_a.log 2>&1
 uv run python agent7.py "Find 3 family-friendly things to do in Tokyo this weekend. Check Saturday's weather forecast there and tell me which one is most appropriate." > ../query_b.log 2>&1
@@ -27,6 +39,10 @@ uv run python agent7.py "Which tech stack combination do I prefer for rapid prot
 uv run python agent7.py "What quick nutritious meal have I mastered that takes 15 minutes?" > ../query_custom_3_success.log 2>&1
 uv run python agent7.py "What upcoming vacation am I planning with my buddies?" > ../query_custom_4_success.log 2>&1
 uv run python agent7.py "What recent milestone did I achieve in my aquatic lessons?" > ../query_custom_5_success.log 2>&1
+
+echo "Killing Gateway..."
+lsof -ti:8107 | xargs kill -9 2>/dev/null || true
+echo "Done!"
 
 # Recompile README
 python3 compile_readme.py

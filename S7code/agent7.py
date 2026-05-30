@@ -82,10 +82,11 @@ async def run(query: str) -> str:
             await session.initialize()
             mcp_tools = (await session.list_tools()).tools
             tools_for_decision = _mcp_tools_for_decision(mcp_tools)
-            print(f"[mcp] loaded {len(mcp_tools)} tools: {[t.name for t in mcp_tools]}")
+            task_desc = f"run {run_id[:8]}  ─  query: {query}"
+            print(f"\n[START] {task_desc}\n")
 
-            for it in range(1, MAX_ITERATIONS + 1):
-                print(f"\n─── iter {it} ─────────────────────────────────────────────")
+            for it in range(1, 15):
+                print(f"\n--- Iteration {it} ---")
 
                 # 1. MEMORY READ
                 hits = memory.read(query, history)

@@ -226,7 +226,7 @@ def observe(
 
         gid = prior_goals[i].id if i < len(prior_goals) else new_id("g")
         was_done = prior_goals[i].done if i < len(prior_goals) else False
-
+        
         proposed_done = was_done or delta.done
         if proposed_done and not was_done:
             gtext_lc = delta.text.lower()
@@ -234,11 +234,27 @@ def observe(
                 has_answer = any(
                     h.get("kind") == "answer"
                     and h.get("goal_id") == gid
-                    and len((h.get("text") or "")) > 60
+                    and len((h.get("text") or "")) > 10
                     for h in history
                 )
                 if not has_answer:
                     proposed_done = False
+            else:
+                # If it's an action goal, don't let it be marked done if the tool failed
+                last_action_error = any(
+                    h.get("kind") == "action"
+                    and h.get("goal_id") == gid
+                    and "Error" in (h.get("result_descriptor") or "")
+                    for h in reversed(history)
+                )
+                if last_action_error:
+                    # Actually, we should only check if the MOST RECENT action for this goal was an error
+                    # Let's find the last action for this goal
+                    for h in reversed(history):
+                        if h.get("kind") == "action" and h.get("goal_id") == gid:
+                            if "Error" in (h.get("result_descriptor") or ""):
+                                proposed_done = False
+                            break
 
         out_goals.append(Goal(
             id=gid,
